@@ -1,0 +1,1032 @@
+{
+ "level": "c1",
+ "day": 30,
+ "count": 128,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "de-c1-day30r-001",
+   "fr": "Willkommen zur großen Wiederholung des Niveaus.",
+   "ar": "أهلاً بيك في المراجعة الكبيرة للمستوى",
+   "bytes": 28032
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "de-c1-day30r-002",
+   "fr": "Wir gehen gemeinsam die wichtigsten Sätze jedes Tages durch.",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 31872
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "de-c1-day30r-003",
+   "fr": "Tag 1 : Aussagen und Vorbehalte.",
+   "ar": "اليوم 1 : أساليب الجزم والتحفظ",
+   "bytes": 29952
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "de-c1-day30r-004",
+   "fr": "Allem Anschein nach wird das Projekt verschoben.",
+   "ar": "على ما يبدو المشروع هيتأجل",
+   "bytes": 28608
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "de-c1-day30r-005",
+   "fr": "Das lässt sich so pauschal nicht sagen.",
+   "ar": "مينفعش نقول كده بشكل عام",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "de-c1-day30r-006",
+   "fr": "Bis zu einem gewissen Grad trifft das zu.",
+   "ar": "لحد درجة معينة ده صحيح",
+   "bytes": 23424
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "de-c1-day30r-007",
+   "fr": "Es ist nicht auszuschließen, dass sich die Lage rasch ändert.",
+   "ar": "مش مستبعد إن الوضع يتغير بسرعة",
+   "bytes": 33792
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "de-c1-day30r-008",
+   "fr": "Tag 2 : Nominalisierung.",
+   "ar": "اليوم 2 : الأسماء المشتقة من الأفعال",
+   "bytes": 22464
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "de-c1-day30r-009",
+   "fr": "Die Verabschiedung des Gesetzes steht bevor.",
+   "ar": "إقرار القانون قرب",
+   "bytes": 27264
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "de-c1-day30r-010",
+   "fr": "Trotz der Verzögerung blieb das Team gelassen.",
+   "ar": "رغم التأخير الفريق فضل هادي",
+   "bytes": 29568
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "de-c1-day30r-011",
+   "fr": "Die Erhöhung der Preise wurde angekündigt.",
+   "ar": "رفع الأسعار اتعلن",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "de-c1-day30r-012",
+   "fr": "Die Einrichtung des Systems hat viel Zeit gekostet.",
+   "ar": "إنشاء النظام أخد وقت كتير",
+   "bytes": 30912
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "de-c1-day30r-013",
+   "fr": "Tag 3 : Gehobener Sprachgebrauch.",
+   "ar": "اليوم 3 : الأسلوب الرسمي",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "de-c1-day30r-014",
+   "fr": "Hiermit teile ich Ihnen mit, dass der Antrag genehmigt wurde.",
+   "ar": "بخبركم بموجب ده إن الطلب اتوافق عليه",
+   "bytes": 32448
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "de-c1-day30r-015",
+   "fr": "Für Rückfragen stehe ich Ihnen jederzeit zur Verfügung.",
+   "ar": "أنا تحت أمركم في أي وقت لأي استفسار",
+   "bytes": 28992
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "de-c1-day30r-016",
+   "fr": "Mit vorzüglicher Hochachtung.",
+   "ar": "مع فائق الاحترام",
+   "bytes": 19584
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "de-c1-day30r-017",
+   "fr": "Wir bitten um Verständnis für diese Unannehmlichkeit.",
+   "ar": "بنطلب تفهمكم لهذا الإزعاج",
+   "bytes": 28992
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "de-c1-day30r-018",
+   "fr": "Tag 4 : Differenziert argumentieren.",
+   "ar": "اليوم 4 : عرض الرأي بدقة",
+   "bytes": 28224
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "de-c1-day30r-019",
+   "fr": "Dagegen lässt sich einwenden, dass die Kosten zu hoch sind.",
+   "ar": "ممكن نعترض بإن التكلفة عالية قوي",
+   "bytes": 35328
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "de-c1-day30r-020",
+   "fr": "Man darf dabei nicht außer Acht lassen, dass es Ausnahmen gibt.",
+   "ar": "مينفعش نتجاهل إن فيه استثناءات",
+   "bytes": 34368
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "de-c1-day30r-021",
+   "fr": "Zusammenfassend lässt sich festhalten, dass beide Seiten recht haben.",
+   "ar": "في الخلاصة نقدر نقول إن الطرفين عندهم حق",
+   "bytes": 33024
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "de-c1-day30r-022",
+   "fr": "Einerseits klingt die Idee verlockend, andererseits birgt sie Risiken.",
+   "ar": "من ناحية الفكرة مغرية ومن ناحية فيها مخاطر",
+   "bytes": 36864
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "de-c1-day30r-023",
+   "fr": "Tag 5 : Stilmittel und Nuancen.",
+   "ar": "اليوم 5 : الصور البلاغية والأسلوب",
+   "bytes": 28608
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "de-c1-day30r-024",
+   "fr": "Er sprach in Rätseln und ließ alle im Dunkeln.",
+   "ar": "اتكلم بالألغاز وسابهم كلهم في الظلام",
+   "bytes": 29568
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "de-c1-day30r-025",
+   "fr": "Seine Worte hallten lange nach.",
+   "ar": "كلامه فضل صداه كتير",
+   "bytes": 21888
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "de-c1-day30r-026",
+   "fr": "Der Text lebt von seiner Ironie.",
+   "ar": "النص عايش على السخرية بتاعته",
+   "bytes": 22464
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "de-c1-day30r-027",
+   "fr": "Seine Worte klingen mir noch im Ohr.",
+   "ar": "كلامه لسه بيرن في ودني",
+   "bytes": 21888
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "de-c1-day30r-028",
+   "fr": "Tag 7 : Zusammenfassen und Auswerten.",
+   "ar": "اليوم 7 : التلخيص الأكاديمي",
+   "bytes": 32832
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "de-c1-day30r-029",
+   "fr": "Im Mittelpunkt der Studie steht die Frage nach der Gerechtigkeit.",
+   "ar": "محور الدراسة هو سؤال العدالة",
+   "bytes": 34368
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "de-c1-day30r-030",
+   "fr": "Daraus leitet sie eine These ab.",
+   "ar": "من ده بتستنتج فرضية",
+   "bytes": 19968
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "de-c1-day30r-031",
+   "fr": "Die Argumentation ist stringent aufgebaut.",
+   "ar": "الحجج مترتبة بشكل منطقي",
+   "bytes": 26304
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "de-c1-day30r-032",
+   "fr": "Der Autor geht den Ursachen dieses Phänomens nach.",
+   "ar": "الكاتب بيدور على أسباب الظاهرة دي",
+   "bytes": 29952
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "de-c1-day30r-033",
+   "fr": "Tag 8 : Verben mit festen Ergänzungen.",
+   "ar": "اليوم 8 : الأفعال ذات التراكيب الدقيقة",
+   "bytes": 33408
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "de-c1-day30r-034",
+   "fr": "Sie sieht sich mit hohen Erwartungen konfrontiert.",
+   "ar": "هي بتواجه توقعات عالية",
+   "bytes": 27264
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "de-c1-day30r-035",
+   "fr": "Sie setzt sich für Menschenrechte ein.",
+   "ar": "هي بتدافع عن حقوق الإنسان",
+   "bytes": 22272
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "de-c1-day30r-036",
+   "fr": "Er sieht von einer Anzeige ab.",
+   "ar": "هو بيتراجع عن تقديم بلاغ",
+   "bytes": 21504
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "de-c1-day30r-037",
+   "fr": "Ihm liegt daran, dass alles vor seiner Abreise geklärt ist.",
+   "ar": "يهمه إن كل حاجة تتحل قبل سفره",
+   "bytes": 33024
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "de-c1-day30r-038",
+   "fr": "Tag 9 : Wirtschaft im Detail.",
+   "ar": "اليوم 9 : الاقتصاد المتقدم",
+   "bytes": 25344
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "de-c1-day30r-039",
+   "fr": "Der Konzern musste Stellen abbauen.",
+   "ar": "المجموعة اضطرت تقلل الوظايف",
+   "bytes": 22272
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "de-c1-day30r-040",
+   "fr": "Lieferketten sind weltweit unter Druck geraten.",
+   "ar": "سلاسل الإمداد اتضغطت في العالم",
+   "bytes": 28608
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "de-c1-day30r-041",
+   "fr": "Die Staatsverschuldung hat einen Höchststand erreicht.",
+   "ar": "الدين العام وصل لأعلى مستوى",
+   "bytes": 28032
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "de-c1-day30r-042",
+   "fr": "Die Arbeitslosenquote ist leicht gesunken.",
+   "ar": "نسبة البطالة نزلت شوية",
+   "bytes": 27264
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "de-c1-day30r-043",
+   "fr": "Tag 10 : Recht und Handel.",
+   "ar": "اليوم 10 : القانون والتجارة",
+   "bytes": 22848
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "de-c1-day30r-044",
+   "fr": "Die Haftung ist auf Vorsatz beschränkt.",
+   "ar": "المسؤولية محصورة في العمد",
+   "bytes": 24192
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "de-c1-day30r-045",
+   "fr": "Die Kündigungsfrist beträgt sechs Wochen.",
+   "ar": "مهلة الإنهاء ست أسابيع",
+   "bytes": 27072
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "de-c1-day30r-046",
+   "fr": "Die Lieferung erfolgt frei Haus.",
+   "ar": "التوصيل لحد البيت من غير مصاريف",
+   "bytes": 20544
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "de-c1-day30r-047",
+   "fr": "Die Parteien verpflichten sich zur Vertraulichkeit.",
+   "ar": "الأطراف بيلتزموا بالسرية",
+   "bytes": 27648
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "de-c1-day30r-048",
+   "fr": "Tag 11 : Gesundheit und Gesellschaft.",
+   "ar": "اليوم 11 : الصحة والمجتمع",
+   "bytes": 28224
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "de-c1-day30r-049",
+   "fr": "Vorsorge ist wirksamer als Behandlung.",
+   "ar": "الوقاية أنفع من العلاج",
+   "bytes": 25728
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "de-c1-day30r-050",
+   "fr": "Die Impfquote liegt unter dem Zielwert.",
+   "ar": "نسبة التطعيم أقل من المستهدف",
+   "bytes": 24768
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "de-c1-day30r-051",
+   "fr": "Die Nebenwirkungen sind in der Regel gering.",
+   "ar": "الأعراض الجانبية غالبا بسيطة",
+   "bytes": 24192
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "de-c1-day30r-052",
+   "fr": "Das Gesundheitssystem steht unter hohem Druck.",
+   "ar": "نظام الصحة تحت ضغط كبير",
+   "bytes": 25728
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "de-c1-day30r-053",
+   "fr": "Tag 13 : Politik und Gesellschaft.",
+   "ar": "اليوم 13 : السياسة والمجتمع",
+   "bytes": 29568
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "de-c1-day30r-054",
+   "fr": "Die Wahlbeteiligung ist deutlich gesunken.",
+   "ar": "نسبة المشاركة في الانتخابات نزلت بوضوح",
+   "bytes": 25344
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "de-c1-day30r-055",
+   "fr": "Die Debatte verläuft zunehmend emotional.",
+   "ar": "النقاش بيبقى عاطفي أكتر",
+   "bytes": 24768
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "de-c1-day30r-056",
+   "fr": "Die Medien berichteten ausführlich über den Skandal.",
+   "ar": "الإعلام غطى الفضيحة بالتفصيل",
+   "bytes": 30528
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "de-c1-day30r-057",
+   "fr": "Die Regierung muss den Bürgern Rechenschaft ablegen.",
+   "ar": "الحكومة لازم تحاسب قدام المواطنين",
+   "bytes": 29184
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "de-c1-day30r-058",
+   "fr": "Tag 14 : Wissenschaft und Technik.",
+   "ar": "اليوم 14 : العلوم والتكنولوجيا",
+   "bytes": 28032
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "de-c1-day30r-059",
+   "fr": "Künstliche Intelligenz verändert die Arbeitswelt grundlegend.",
+   "ar": "الذكاء الاصطناعي بيغير عالم الشغل من الأساس",
+   "bytes": 34944
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "de-c1-day30r-060",
+   "fr": "Die Entwicklung erneuerbarer Energien schreitet voran.",
+   "ar": "تطوير الطاقة المتجددة ماشي لقدام",
+   "bytes": 27264
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "de-c1-day30r-061",
+   "fr": "Wissenschaftler warnen vor voreiligen Schlüssen.",
+   "ar": "العلماء بيحذروا من استنتاجات متسرعة",
+   "bytes": 28224
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "de-c1-day30r-062",
+   "fr": "Wissenschaftliche Fortschritte verändern unseren Alltag.",
+   "ar": "التقدم العلمي بيغير حياتنا اليومية",
+   "bytes": 31488
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "de-c1-day30r-063",
+   "fr": "Tag 15 : Literatur und Schreiben.",
+   "ar": "اليوم 15 : الأدب والكتابة",
+   "bytes": 28608
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "de-c1-day30r-064",
+   "fr": "Die Sprache des Autors ist von eindringlicher Bildhaftigkeit.",
+   "ar": "لغة الكاتب فيها صور مؤثرة جدا",
+   "bytes": 36864
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "de-c1-day30r-065",
+   "fr": "Das Gedicht lebt von seinem Rhythmus.",
+   "ar": "القصيدة عايشة على الإيقاع بتاعها",
+   "bytes": 24768
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "de-c1-day30r-066",
+   "fr": "Die Kritiker lobten den Mut des Autors.",
+   "ar": "النقاد مدحوا شجاعة الكاتب",
+   "bytes": 28992
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "de-c1-day30r-067",
+   "fr": "Der Roman zeichnet den Aufstieg und Fall einer Familie nach.",
+   "ar": "الرواية بترصد صعود وسقوط عيلة",
+   "bytes": 37632
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "de-c1-day30r-068",
+   "fr": "Tag 16 : Umwelt und Klima.",
+   "ar": "اليوم 16 : البيئة والمناخ",
+   "bytes": 27072
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "de-c1-day30r-069",
+   "fr": "Die Emissionen müssen drastisch gesenkt werden.",
+   "ar": "الانبعاثات لازم تقل بشكل كبير",
+   "bytes": 27264
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "de-c1-day30r-070",
+   "fr": "Jeder Einzelne kann einen Beitrag leisten.",
+   "ar": "كل واحد ممكن يساهم",
+   "bytes": 23232
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "de-c1-day30r-071",
+   "fr": "Nachhaltigkeit darf kein leeres Schlagwort bleiben.",
+   "ar": "الاستدامة مينفعش تفضل شعار فاضي",
+   "bytes": 31488
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "de-c1-day30r-072",
+   "fr": "Der Klimawandel ist inzwischen Realität.",
+   "ar": "تغير المناخ بقى حقيقة",
+   "bytes": 22848
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "de-c1-day30r-073",
+   "fr": "Tag 17 : Ideen und Reflexion.",
+   "ar": "اليوم 17 : الأفكار والتأمل",
+   "bytes": 27648
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "de-c1-day30r-074",
+   "fr": "Freiheit ist ohne Verantwortung nicht denkbar.",
+   "ar": "الحرية مش ممكن تتصور من غير مسؤولية",
+   "bytes": 30528
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "de-c1-day30r-075",
+   "fr": "Das Glück liegt oft im Verzicht.",
+   "ar": "السعادة غالبا في التخلي",
+   "bytes": 21312
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "de-c1-day30r-076",
+   "fr": "Nachdenken ist der erste Schritt zur Veränderung.",
+   "ar": "التفكير أول خطوة للتغيير",
+   "bytes": 29184
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "de-c1-day30r-077",
+   "fr": "Was verleiht unserem Dasein einen Sinn?",
+   "ar": "إيه اللي بيدي لوجودنا معنى؟",
+   "bytes": 27264
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "de-c1-day30r-078",
+   "fr": "Tag 19 : Medien und Information.",
+   "ar": "اليوم 19 : الإعلام والمعلومات",
+   "bytes": 32832
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "de-c1-day30r-079",
+   "fr": "Die Quelle sollte stets überprüft werden.",
+   "ar": "لازم دايما نتأكد من المصدر",
+   "bytes": 23232
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "de-c1-day30r-080",
+   "fr": "Die Schlagzeile war bewusst reißerisch formuliert.",
+   "ar": "العنوان اتكتب عن قصد بشكل مثير",
+   "bytes": 25344
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "de-c1-day30r-081",
+   "fr": "Ein Faktencheck stellte den Sachverhalt richtig.",
+   "ar": "تدقيق الحقائق صحح الموضوع",
+   "bytes": 26304
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "de-c1-day30r-082",
+   "fr": "Falschmeldungen verbreiten sich blitzschnell.",
+   "ar": "الأخبار الكاذبة بتنتشر بسرعة البرق",
+   "bytes": 24768
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "de-c1-day30r-083",
+   "fr": "Tag 20 : Hochschulbildung.",
+   "ar": "اليوم 20 : التعليم العالي",
+   "bytes": 25152
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "de-c1-day30r-084",
+   "fr": "Die Studiengebühren sorgen für Kontroversen.",
+   "ar": "الرسوم الدراسية بتثير جدل",
+   "bytes": 25344
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "de-c1-day30r-085",
+   "fr": "Der Abschluss öffnet viele Türen.",
+   "ar": "الشهادة بتفتح أبواب كتير",
+   "bytes": 21312
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "de-c1-day30r-086",
+   "fr": "Das Seminar fordert eigenständiges Denken.",
+   "ar": "الندوة بتطلب تفكير مستقل",
+   "bytes": 27072
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "de-c1-day30r-087",
+   "fr": "Ein Hochschulstudium verlangt Disziplin.",
+   "ar": "الدراسة الجامعية بتتطلب انضباط",
+   "bytes": 26112
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "de-c1-day30r-088",
+   "fr": "Tag 21 : Geschichte und Erinnerung.",
+   "ar": "اليوم 21 : التاريخ والذاكرة",
+   "bytes": 36288
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "de-c1-day30r-089",
+   "fr": "Die Ausstellung erinnert an die Opfer des Krieges.",
+   "ar": "المعرض بيفكرنا بضحايا الحرب",
+   "bytes": 27648
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "de-c1-day30r-090",
+   "fr": "Aus der Vergangenheit sollte man Lehren ziehen.",
+   "ar": "لازم نتعلم من الماضي",
+   "bytes": 24768
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "de-c1-day30r-091",
+   "fr": "Erinnerungskultur ist eine gesellschaftliche Aufgabe.",
+   "ar": "ثقافة التذكر مسؤولية المجتمع",
+   "bytes": 30144
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "de-c1-day30r-092",
+   "fr": "Die Ereignisse jener Zeit haben Europa geprägt.",
+   "ar": "أحداث الفترة دي شكلت أوروبا",
+   "bytes": 31488
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "de-c1-day30r-093",
+   "fr": "Tag 22 : Kunst und Kultur.",
+   "ar": "اليوم 22 : الفن والثقافة",
+   "bytes": 29952
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "de-c1-day30r-094",
+   "fr": "Der Regisseur verzichtet bewusst auf Dialoge.",
+   "ar": "المخرج بيستغنى عن الحوار عن قصد",
+   "bytes": 28992
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "de-c1-day30r-095",
+   "fr": "Das Gemälde wirkt auf den ersten Blick schlicht.",
+   "ar": "اللوحة شكلها بسيط من أول نظرة",
+   "bytes": 26304
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "de-c1-day30r-096",
+   "fr": "Das Theater setzt auf junge Autoren.",
+   "ar": "المسرح بيراهن على كتاب شباب",
+   "bytes": 24384
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "de-c1-day30r-097",
+   "fr": "Die Ausstellung vereint Werke aus drei Jahrhunderten.",
+   "ar": "المعرض بيجمع أعمال من تلات قرون",
+   "bytes": 27648
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "de-c1-day30r-098",
+   "fr": "Tag 23 : Berufswelt.",
+   "ar": "اليوم 23 : العمل والمهنة",
+   "bytes": 22464
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "de-c1-day30r-099",
+   "fr": "Sie bewirbt sich auf eine Führungsposition.",
+   "ar": "هي بتقدم على منصب قيادي",
+   "bytes": 23808
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "de-c1-day30r-100",
+   "fr": "Er strebt eine Beförderung an.",
+   "ar": "هو بيسعى لترقية",
+   "bytes": 18432
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "de-c1-day30r-101",
+   "fr": "Die Work-Life-Balance gewinnt an Gewicht.",
+   "ar": "التوازن بين الشغل والحياة بيكسب أهمية",
+   "bytes": 25152
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "de-c1-day30r-102",
+   "fr": "Gleitzeit überzeugt immer mehr Beschäftigte.",
+   "ar": "الدوام المرن بيقنع موظفين أكتر",
+   "bytes": 27264
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "de-c1-day30r-103",
+   "fr": "Tag 25 : Werte und Lebensstile.",
+   "ar": "اليوم 25 : القيم وأنماط الحياة",
+   "bytes": 32448
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "de-c1-day30r-104",
+   "fr": "Die Generationen denken oft unterschiedlich.",
+   "ar": "الأجيال غالبا بتفكر بشكل مختلف",
+   "bytes": 24768
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "de-c1-day30r-105",
+   "fr": "Konsum bestimmt vielerorts den Alltag.",
+   "ar": "الاستهلاك بيحدد الحياة اليومية في أماكن كتير",
+   "bytes": 25344
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "de-c1-day30r-106",
+   "fr": "Minimalismus liegt im Trend.",
+   "ar": "البساطة في الاستهلاك موضة دلوقتي",
+   "bytes": 19968
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "de-c1-day30r-107",
+   "fr": "Die Werte einer Gesellschaft entwickeln sich ständig weiter.",
+   "ar": "قيم المجتمع بتتطور باستمرار",
+   "bytes": 32448
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "de-c1-day30r-108",
+   "fr": "Tag 26 : Reisen und Regionen.",
+   "ar": "اليوم 26 : السفر والجغرافيا",
+   "bytes": 29952
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "de-c1-day30r-109",
+   "fr": "Die Reise führte uns quer durch das Land.",
+   "ar": "الرحلة خدتنا عبر البلد كلها",
+   "bytes": 22848
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "de-c1-day30r-110",
+   "fr": "Wir übernachteten in einem abgelegenen Dorf.",
+   "ar": "بتنا في قرية بعيدة",
+   "bytes": 29952
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "de-c1-day30r-111",
+   "fr": "Sprachkenntnisse erleichtern das Reisen erheblich.",
+   "ar": "معرفة اللغة بتسهل السفر جدا",
+   "bytes": 31488
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "de-c1-day30r-112",
+   "fr": "Diese Region zieht jedes Jahr Millionen Besucher an.",
+   "ar": "المنطقة دي بتجذب ملايين الزوار كل سنة",
+   "bytes": 35328
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "de-c1-day30r-113",
+   "fr": "Tag 27 : Gefühle und Zwischentöne.",
+   "ar": "اليوم 27 : العواطف والفروق الدقيقة",
+   "bytes": 35904
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "de-c1-day30r-114",
+   "fr": "Eine leise Wehmut überkam ihn.",
+   "ar": "شعور خفيف بالحنين غمره",
+   "bytes": 23424
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "de-c1-day30r-115",
+   "fr": "Er war zutiefst enttäuscht.",
+   "ar": "كان محبط جدا",
+   "bytes": 19584
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "de-c1-day30r-116",
+   "fr": "Ihre Gelassenheit beeindruckt mich immer wieder.",
+   "ar": "هدوءها بيبهرني كل مرة",
+   "bytes": 28032
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "de-c1-day30r-117",
+   "fr": "Ich schwanke zwischen zwei Gefühlen.",
+   "ar": "أنا متردد بين شعورين",
+   "bytes": 22848
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "de-c1-day30r-118",
+   "fr": "Tag 28 : Verhandeln und Überzeugen.",
+   "ar": "اليوم 28 : التفاوض والإقناع",
+   "bytes": 36672
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "de-c1-day30r-119",
+   "fr": "Das Angebot ist für uns leider nicht annehmbar.",
+   "ar": "للأسف العرض ده مش مقبول عندنا",
+   "bytes": 24768
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "de-c1-day30r-120",
+   "fr": "Lassen Sie uns zunächst die Eckpunkte klären.",
+   "ar": "خلينا الأول نوضح النقاط الأساسية",
+   "bytes": 21888
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "de-c1-day30r-121",
+   "fr": "Damit wären wir uns einig.",
+   "ar": "كده إحنا متفقين",
+   "bytes": 18048
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "de-c1-day30r-122",
+   "fr": "Ich schlage vor, dass wir uns auf halbem Weg treffen.",
+   "ar": "بقترح نتقابل في منتصف الطريق",
+   "bytes": 26688
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "de-c1-day30r-123",
+   "fr": "Tag 29 : Wiederholung C1.",
+   "ar": "اليوم 29 : مراجعة المستوى الخامس",
+   "bytes": 31104
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "de-c1-day30r-124",
+   "fr": "Man lernt eine Sprache nur, indem man sie benutzt.",
+   "ar": "مش بنتعلم لغة إلا بإننا نستعملها",
+   "bytes": 28608
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "de-c1-day30r-125",
+   "fr": "Dem Wortschatz kommt eine Schlüsselrolle zu.",
+   "ar": "المفردات ليها دور أساسي",
+   "bytes": 22464
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "de-c1-day30r-126",
+   "fr": "Sprache ist der Schlüssel zu fremden Welten.",
+   "ar": "اللغة مفتاح العوالم الغريبة",
+   "bytes": 28608
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "de-c1-day30r-127",
+   "fr": "Im Rückblick war es eine sehr reiche Zeit.",
+   "ar": "لما أبص ورا كانت فترة غنية جدا",
+   "bytes": 25344
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "de-c1-day30r-128",
+   "fr": "Fertig.",
+   "ar": "كده خلصنا",
+   "bytes": 9984
+  }
+ ]
+}
