@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 1,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "de-c1-day01-s01",
+   "fr": "Es steht außer Frage, dass sich die Lage verbessert hat.",
+   "ar": "مفيش شك إن الوضع اتحسن",
+   "bytes": 27264
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "de-c1-day01-s02",
+   "fr": "Allem Anschein nach wird das Projekt verschoben.",
+   "ar": "على ما يبدو المشروع هيتأجل",
+   "bytes": 22464
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "de-c1-day01-s03",
+   "fr": "Man könnte sogar behaupten, das Gegenteil sei der Fall.",
+   "ar": "ممكن حتى نقول إن العكس هو الصح",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "de-c1-day01-s04",
+   "fr": "Dem Bericht zufolge sind die Zahlen rückläufig.",
+   "ar": "حسب التقرير الأرقام بتنزل",
+   "bytes": 24768
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "de-c1-day01-s05",
+   "fr": "Ich neige zu der Annahme, dass er recht hat.",
+   "ar": "أنا ميال أصدق إنه عنده حق",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "de-c1-day01-s06",
+   "fr": "Das lässt sich so pauschal nicht sagen.",
+   "ar": "مينفعش نقول كده بشكل عام",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "de-c1-day01-s07",
+   "fr": "Es bleibt abzuwarten, ob die Maßnahmen greifen.",
+   "ar": "لسه لازم نستنى نشوف الإجراءات هتنفع ولا لأ",
+   "bytes": 24384
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "de-c1-day01-s08",
+   "fr": "Zweifellos handelt es sich um einen Sonderfall.",
+   "ar": "من غير شك دي حالة خاصة",
+   "bytes": 24384
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "de-c1-day01-s09",
+   "fr": "Bis zu einem gewissen Grad trifft das zu.",
+   "ar": "لحد درجة معينة ده صحيح",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "de-c1-day01-s10",
+   "fr": "Ich möchte mich da nicht festlegen.",
+   "ar": "مش عايز أحدد موقف في ده",
+   "bytes": 17472
+  },
+  {
+   "line": 11,
+   "file": "day01-line011.mp3",
+   "sentence_id": "de-c1-day01-s11",
+   "fr": "Es ist nicht auszuschließen, dass sich die Lage rasch ändert.",
+   "ar": "مش مستبعد إن الوضع يتغير بسرعة",
+   "bytes": 29568
+  },
+  {
+   "line": 12,
+   "file": "day01-line012.mp3",
+   "sentence_id": "de-c1-day01-s12",
+   "fr": "Experten zufolge wird sich der Trend bestätigen.",
+   "ar": "حسب الخبراء الاتجاه ده هيتأكد",
+   "bytes": 28032
+  },
+  {
+   "line": 13,
+   "file": "day01-line013.mp3",
+   "sentence_id": "de-c1-day01-s13",
+   "fr": "Dennoch ist Vorsicht geboten.",
+   "ar": "ومع كده لازم نكون حذرين",
+   "bytes": 19392
+  },
+  {
+   "line": 14,
+   "file": "day01-line014.mp3",
+   "sentence_id": "de-c1-day01-s14",
+   "fr": "Ich möchte nicht behaupten, dass das gesichert ist.",
+   "ar": "مش عايز أقول إن ده مؤكد",
+   "bytes": 24768
+  },
+  {
+   "line": 15,
+   "file": "day01-line015.mp3",
+   "sentence_id": "de-c1-day01-s15",
+   "fr": "Man muss einräumen, dass sich einiges verändert hat.",
+   "ar": "لازم نعترف إن حاجات كتير اتغيرت",
+   "bytes": 29952
+  }
+ ]
+}

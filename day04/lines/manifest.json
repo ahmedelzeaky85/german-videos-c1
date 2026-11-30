@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "de-c1-day04-s01",
+   "fr": "Einerseits überzeugt das Argument, andererseits fehlen Belege.",
+   "ar": "من ناحية الحجة مقنعة ومن ناحية تانية الأدلة ناقصة",
+   "bytes": 35712
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "de-c1-day04-s02",
+   "fr": "Dagegen lässt sich einwenden, dass die Kosten zu hoch sind.",
+   "ar": "ممكن نعترض بإن التكلفة عالية قوي",
+   "bytes": 28224
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "de-c1-day04-s03",
+   "fr": "Ich teile Ihre Auffassung nur bedingt.",
+   "ar": "أنا بوافقك في رأيك بشروط بس",
+   "bytes": 21888
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "de-c1-day04-s04",
+   "fr": "Entscheidend ist letztlich, wie die Maßnahme umgesetzt wird.",
+   "ar": "الحاسم في الآخر هو إزاي هتتنفذ الإجراءات",
+   "bytes": 28608
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "de-c1-day04-s05",
+   "fr": "Das Argument greift meines Erachtens zu kurz.",
+   "ar": "الحجة دي في رأيي سطحية",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "de-c1-day04-s06",
+   "fr": "Man darf dabei nicht außer Acht lassen, dass es Ausnahmen gibt.",
+   "ar": "مينفعش نتجاهل إن فيه استثناءات",
+   "bytes": 30528
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "de-c1-day04-s07",
+   "fr": "Daraus folgt zwingend, dass wir umdenken müssen.",
+   "ar": "ينتج عن ده بالضرورة إننا نغير تفكيرنا",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "de-c1-day04-s08",
+   "fr": "Ich halte dem entgegen, dass die Studie veraltet ist.",
+   "ar": "أنا برد وأقول إن الدراسة قديمة",
+   "bytes": 28032
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "de-c1-day04-s09",
+   "fr": "Zusammenfassend lässt sich festhalten, dass beide Seiten recht haben.",
+   "ar": "في الخلاصة نقدر نقول إن الطرفين عندهم حق",
+   "bytes": 33792
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "de-c1-day04-s10",
+   "fr": "Dieser Gedanke verdient es, weiterverfolgt zu werden.",
+   "ar": "الفكرة دي تستاهل نكمل فيها",
+   "bytes": 28992
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "de-c1-day04-s11",
+   "fr": "Einerseits klingt die Idee verlockend, andererseits birgt sie Risiken.",
+   "ar": "من ناحية الفكرة مغرية ومن ناحية فيها مخاطر",
+   "bytes": 40512
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "de-c1-day04-s12",
+   "fr": "Man könnte einwenden, dass die Argumentation zu simpel ist.",
+   "ar": "ممكن نعترض إن الحجة بسيطة زيادة",
+   "bytes": 33792
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "de-c1-day04-s13",
+   "fr": "Ich teile Ihre Meinung, mit einer kleinen Einschränkung.",
+   "ar": "أنا موافق على رأيك مع تحفظ بسيط",
+   "bytes": 33408
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "de-c1-day04-s14",
+   "fr": "Alles hängt davon ab, wie die Regelung angewendet wird.",
+   "ar": "كل حاجة بتعتمد على إزاي هيتطبق القانون",
+   "bytes": 30528
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "de-c1-day04-s15",
+   "fr": "Letztlich treffen sich beide Positionen.",
+   "ar": "في الآخر الموقفين بيتلاقوا",
+   "bytes": 23232
+  }
+ ]
+}

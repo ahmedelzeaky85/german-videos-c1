@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "de-c1-day05-s01",
+   "fr": "Die Stille war ohrenbetäubend.",
+   "ar": "الهدوء كان يصم الآذان",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "de-c1-day05-s02",
+   "fr": "Er sprach in Rätseln und ließ alle im Dunkeln.",
+   "ar": "اتكلم بالألغاز وسابهم كلهم في الظلام",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "de-c1-day05-s03",
+   "fr": "Das ist ein Tropfen auf den heißen Stein.",
+   "ar": "ده نقطة في بحر",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "de-c1-day05-s04",
+   "fr": "Sie hat ein dickes Fell entwickelt.",
+   "ar": "طورت جلد تخين",
+   "bytes": 19392
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "de-c1-day05-s05",
+   "fr": "Der Vergleich hinkt gewaltig.",
+   "ar": "المقارنة دي مش في محلها خالص",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "de-c1-day05-s06",
+   "fr": "Seine Worte hallten lange nach.",
+   "ar": "كلامه فضل صداه كتير",
+   "bytes": 19584
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "de-c1-day05-s07",
+   "fr": "Hier schwingt ein leiser Vorwurf mit.",
+   "ar": "فيه لوم خفيف في الكلام ده",
+   "bytes": 22464
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "de-c1-day05-s08",
+   "fr": "Zwischen den Zeilen steht mehr, als man denkt.",
+   "ar": "بين السطور أكتر مما نتخيل",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "de-c1-day05-s09",
+   "fr": "Der Text lebt von seiner Ironie.",
+   "ar": "النص عايش على السخرية بتاعته",
+   "bytes": 18624
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "de-c1-day05-s10",
+   "fr": "Mit spitzer Feder kritisierte er die Zustände.",
+   "ar": "بقلم حاد انتقد الأوضاع",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "de-c1-day05-s11",
+   "fr": "Seine Worte klingen mir noch im Ohr.",
+   "ar": "كلامه لسه بيرن في ودني",
+   "bytes": 20928
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "de-c1-day05-s12",
+   "fr": "Das ist nur die Spitze des Eisbergs.",
+   "ar": "ده مجرد قمة جبل الجليد",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "de-c1-day05-s13",
+   "fr": "Er hat einen starken Charakter.",
+   "ar": "عنده شخصية قوية",
+   "bytes": 20544
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "de-c1-day05-s14",
+   "fr": "Sie spricht in Andeutungen und lässt alle rätseln.",
+   "ar": "بتتكلم بالتلميح وبتسيب الكل يخمن",
+   "bytes": 29184
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "de-c1-day05-s15",
+   "fr": "Der Text spielt mit der Ironie auf feine Weise.",
+   "ar": "النص بيلعب بالسخرية بشكل رقيق",
+   "bytes": 27264
+  }
+ ]
+}
