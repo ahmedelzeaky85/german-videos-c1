@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 9,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "de-c1-day09-s01",
+   "fr": "Die Inflationsrate ist im letzten Quartal gesunken.",
+   "ar": "معدل التضخم نزل في آخر ربع سنة",
+   "bytes": 30528
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "de-c1-day09-s02",
+   "fr": "Der Konzern musste Stellen abbauen.",
+   "ar": "المجموعة اضطرت تقلل الوظايف",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "de-c1-day09-s03",
+   "fr": "Die Zentralbank hat den Leitzins angehoben.",
+   "ar": "البنك المركزي رفع سعر الفايدة",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "de-c1-day09-s04",
+   "fr": "Anleger reagieren zunehmend verunsichert.",
+   "ar": "المستثمرين بيتصرفوا بقلق متزايد",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "de-c1-day09-s05",
+   "fr": "Die Konjunktur zieht allmählich wieder an.",
+   "ar": "الاقتصاد بيتحسن تدريجيا تاني",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "de-c1-day09-s06",
+   "fr": "Lieferketten sind weltweit unter Druck geraten.",
+   "ar": "سلاسل الإمداد اتضغطت في العالم",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "de-c1-day09-s07",
+   "fr": "Kleine Betriebe leiden unter den hohen Energiekosten.",
+   "ar": "الشركات الصغيرة بتعاني من تكلفة الطاقة العالية",
+   "bytes": 30912
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "de-c1-day09-s08",
+   "fr": "Das Handelsabkommen soll Zölle abschaffen.",
+   "ar": "اتفاقية التجارة هتلغي الجمارك",
+   "bytes": 25152
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "de-c1-day09-s09",
+   "fr": "Die Staatsverschuldung hat einen Höchststand erreicht.",
+   "ar": "الدين العام وصل لأعلى مستوى",
+   "bytes": 24768
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "de-c1-day09-s10",
+   "fr": "Experten rechnen mit einem moderaten Wachstum.",
+   "ar": "الخبرا بيتوقعوا نمو معتدل",
+   "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "de-c1-day09-s11",
+   "fr": "Die Arbeitslosenquote ist leicht gesunken.",
+   "ar": "نسبة البطالة نزلت شوية",
+   "bytes": 24384
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "de-c1-day09-s12",
+   "fr": "Die Investoren zeigen sich zunehmend vorsichtig.",
+   "ar": "المستثمرين بيبقوا أكتر حذر",
+   "bytes": 28992
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "de-c1-day09-s13",
+   "fr": "Die Zentralbank hat die Leitzinsen erhöht.",
+   "ar": "البنك المركزي رفع أسعار الفايدة",
+   "bytes": 24768
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "de-c1-day09-s14",
+   "fr": "Kleine Betriebe leiden unter den gestiegenen Kosten.",
+   "ar": "الشركات الصغيرة بتعاني من ارتفاع التكاليف",
+   "bytes": 29568
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "de-c1-day09-s15",
+   "fr": "Eine nachhaltige Erholung ist schwer vorherzusagen.",
+   "ar": "التعافي المستدام صعب التنبؤ به",
+   "bytes": 32064
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 11,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "de-c1-day11-s01",
+   "fr": "Das Gesundheitssystem steht vor großen Herausforderungen.",
+   "ar": "نظام الصحة قدامه تحديات كبيرة",
+   "bytes": 29952
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "de-c1-day11-s02",
+   "fr": "Vorsorge ist wirksamer als Behandlung.",
+   "ar": "الوقاية أنفع من العلاج",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "de-c1-day11-s03",
+   "fr": "Die Zahl der chronisch Kranken nimmt zu.",
+   "ar": "عدد المرضى المزمنين بيزيد",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "de-c1-day11-s04",
+   "fr": "Psychische Erkrankungen werden oft unterschätzt.",
+   "ar": "الأمراض النفسية غالبا بتتقلل من أهميتها",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "de-c1-day11-s05",
+   "fr": "Der Pflegenotstand verschärft sich.",
+   "ar": "أزمة التمريض بتزيد",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "de-c1-day11-s06",
+   "fr": "Die Impfquote liegt unter dem Zielwert.",
+   "ar": "نسبة التطعيم أقل من المستهدف",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "de-c1-day11-s07",
+   "fr": "Eine ausgewogene Ernährung beugt vielen Leiden vor.",
+   "ar": "الأكل المتوازن بيمنع أمراض كتير",
+   "bytes": 30528
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "de-c1-day11-s08",
+   "fr": "Der Patient wurde umfassend aufgeklärt.",
+   "ar": "المريض اتشرحله كل حاجة بالتفصيل",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "de-c1-day11-s09",
+   "fr": "Die Nebenwirkungen sind in der Regel gering.",
+   "ar": "الأعراض الجانبية غالبا بسيطة",
+   "bytes": 22848
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "de-c1-day11-s10",
+   "fr": "Das Medikament ist rezeptpflichtig.",
+   "ar": "الدوا ده بيتصرف بروشتة",
+   "bytes": 21504
+  },
+  {
+   "line": 11,
+   "file": "day11-line011.mp3",
+   "sentence_id": "de-c1-day11-s11",
+   "fr": "Das Gesundheitssystem steht unter hohem Druck.",
+   "ar": "نظام الصحة تحت ضغط كبير",
+   "bytes": 25344
+  },
+  {
+   "line": 12,
+   "file": "day11-line012.mp3",
+   "sentence_id": "de-c1-day11-s12",
+   "fr": "Vorbeugen ist billiger als Heilen.",
+   "ar": "الوقاية أرخص من العلاج",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day11-line013.mp3",
+   "sentence_id": "de-c1-day11-s13",
+   "fr": "Chronische Krankheiten betreffen einen wachsenden Teil der Bevölkerung.",
+   "ar": "الأمراض المزمنة بتصيب نسبة متزايدة",
+   "bytes": 37248
+  },
+  {
+   "line": 14,
+   "file": "day11-line014.mp3",
+   "sentence_id": "de-c1-day11-s14",
+   "fr": "Der Patient wurde über mögliche Risiken informiert.",
+   "ar": "المريض اتبلغ بالمخاطر المحتملة",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day11-line015.mp3",
+   "sentence_id": "de-c1-day11-s15",
+   "fr": "Dieses Medikament gibt es nur gegen Rezept.",
+   "ar": "الدوا ده ما بيتباعش إلا بروشتة",
+   "bytes": 24192
+  }
+ ]
+}

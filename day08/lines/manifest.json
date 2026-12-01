@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 8,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "de-c1-day08-s01",
+   "fr": "Er beharrt auf seinem Standpunkt.",
+   "ar": "هو متمسك بموقفه",
+   "bytes": 20352
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "de-c1-day08-s02",
+   "fr": "Sie sieht sich mit hohen Erwartungen konfrontiert.",
+   "ar": "هي بتواجه توقعات عالية",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "de-c1-day08-s03",
+   "fr": "Wir kommen nicht umhin, die Regeln zu ändern.",
+   "ar": "مفيش مفر إننا نغير القواعد",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "de-c1-day08-s04",
+   "fr": "Das Unternehmen gedenkt, neue Märkte zu erschließen.",
+   "ar": "الشركة ناوية تفتح أسواق جديدة",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "de-c1-day08-s05",
+   "fr": "Er hat sich nichts zuschulden kommen lassen.",
+   "ar": "هو ما ارتكبش أي غلطة",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "de-c1-day08-s06",
+   "fr": "Sie setzt sich für Menschenrechte ein.",
+   "ar": "هي بتدافع عن حقوق الإنسان",
+   "bytes": 19008
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "de-c1-day08-s07",
+   "fr": "Die Sache beruht auf einem Missverständnis.",
+   "ar": "الموضوع مبني على سوء فهم",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "de-c1-day08-s08",
+   "fr": "Es mangelt uns an Fachkräften.",
+   "ar": "بينقصنا عمال متخصصين",
+   "bytes": 18048
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "de-c1-day08-s09",
+   "fr": "Er sieht von einer Anzeige ab.",
+   "ar": "هو بيتراجع عن تقديم بلاغ",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "de-c1-day08-s10",
+   "fr": "Sie hat sich dazu durchgerungen, zu kündigen.",
+   "ar": "اضطرت بعد تردد إنها تستقيل",
+   "bytes": 22848
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "de-c1-day08-s11",
+   "fr": "Ihm liegt daran, dass alles vor seiner Abreise geklärt ist.",
+   "ar": "يهمه إن كل حاجة تتحل قبل سفره",
+   "bytes": 34752
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "de-c1-day08-s12",
+   "fr": "Sie hat sich schließlich zur Kündigung entschlossen.",
+   "ar": "قررت أخيرا إنها تستقيل",
+   "bytes": 26112
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "de-c1-day08-s13",
+   "fr": "Wir können uns unseren Pflichten nicht entziehen.",
+   "ar": "مش نقدر نتهرب من واجباتنا",
+   "bytes": 25152
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "de-c1-day08-s14",
+   "fr": "Diese Entscheidung beruht auf einer Fehleinschätzung.",
+   "ar": "القرار ده مبني على سوء تقدير",
+   "bytes": 26304
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "de-c1-day08-s15",
+   "fr": "Er hütet sich davor, voreilige Versprechen zu machen.",
+   "ar": "بيحرص ما يوعدش وعود متسرعة",
+   "bytes": 33024
+  }
+ ]
+}
