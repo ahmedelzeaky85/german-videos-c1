@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "de-c1-day23-s01",
+   "fr": "Flexible Arbeitszeiten werden immer beliebter.",
+   "ar": "مواعيد الشغل المرنة بتبقى أشهر",
+   "bytes": 25152
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "de-c1-day23-s02",
+   "fr": "Sie bewirbt sich auf eine Führungsposition.",
+   "ar": "هي بتقدم على منصب قيادي",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "de-c1-day23-s03",
+   "fr": "Das Gehalt richtet sich nach der Berufserfahrung.",
+   "ar": "المرتب بيتحدد حسب الخبرة",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "de-c1-day23-s04",
+   "fr": "Der Fachkräftemangel verschärft sich weiter.",
+   "ar": "نقص العمالة المتخصصة بيزيد",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "de-c1-day23-s05",
+   "fr": "Teamfähigkeit zählt zu den wichtigsten Schlüsselqualifikationen.",
+   "ar": "العمل في فريق من أهم المهارات الأساسية",
+   "bytes": 30912
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "de-c1-day23-s06",
+   "fr": "Er strebt eine Beförderung an.",
+   "ar": "هو بيسعى لترقية",
+   "bytes": 17472
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "de-c1-day23-s07",
+   "fr": "Das Vorstellungsgespräch verlief erfreulich.",
+   "ar": "المقابلة الشخصية عدت كويس",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "de-c1-day23-s08",
+   "fr": "Überstunden werden nicht automatisch vergütet.",
+   "ar": "الساعات الإضافية مش بتتدفع أوتوماتيك",
+   "bytes": 24192
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "de-c1-day23-s09",
+   "fr": "Die Work-Life-Balance gewinnt an Gewicht.",
+   "ar": "التوازن بين الشغل والحياة بيكسب أهمية",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "de-c1-day23-s10",
+   "fr": "Ich möchte mich beruflich neu orientieren.",
+   "ar": "عايز أغير مساري المهني",
+   "bytes": 21312
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "de-c1-day23-s11",
+   "fr": "Gleitzeit überzeugt immer mehr Beschäftigte.",
+   "ar": "الدوام المرن بيقنع موظفين أكتر",
+   "bytes": 28032
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "de-c1-day23-s12",
+   "fr": "Sie bewirbt sich auf eine Stelle in der Geschäftsleitung.",
+   "ar": "بتقدم على وظيفة في الإدارة",
+   "bytes": 27264
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "de-c1-day23-s13",
+   "fr": "Das Gehalt hängt von der Erfahrung ab.",
+   "ar": "المرتب بيعتمد على الخبرة",
+   "bytes": 20928
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "de-c1-day23-s14",
+   "fr": "Teamarbeit ist eine unverzichtbare Fähigkeit.",
+   "ar": "العمل الجماعي مهارة أساسية",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "de-c1-day23-s15",
+   "fr": "Ich möchte mich beruflich verändern.",
+   "ar": "عايز أغير مساري المهني",
+   "bytes": 20544
+  }
+ ]
+}

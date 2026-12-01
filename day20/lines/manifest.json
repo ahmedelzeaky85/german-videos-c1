@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 20,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "de-c1-day20-s01",
+   "fr": "Das Studium erfordert Selbstdisziplin und Ausdauer.",
+   "ar": "الدراسة الجامعية محتاجة انضباط وصبر",
+   "bytes": 29568
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "de-c1-day20-s02",
+   "fr": "Die Studiengebühren sorgen für Kontroversen.",
+   "ar": "الرسوم الدراسية بتثير جدل",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "de-c1-day20-s03",
+   "fr": "Sie promoviert im Fach Soziologie.",
+   "ar": "هي بتعمل دكتوراه في علم الاجتماع",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "de-c1-day20-s04",
+   "fr": "Praxisnahe Lehre gewinnt an Bedeutung.",
+   "ar": "التعليم العملي بيكسب أهمية",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "de-c1-day20-s05",
+   "fr": "Die Hochschule pflegt Kooperationen mit der Wirtschaft.",
+   "ar": "الجامعة عندها تعاون مع الشركات",
+   "bytes": 29952
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "de-c1-day20-s06",
+   "fr": "Der Abschluss öffnet viele Türen.",
+   "ar": "الشهادة بتفتح أبواب كتير",
+   "bytes": 19968
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "de-c1-day20-s07",
+   "fr": "Er hat ein Stipendium für das Ausland erhalten.",
+   "ar": "حصل على منحة للخارج",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "de-c1-day20-s08",
+   "fr": "Wissenschaftliches Arbeiten setzt saubere Quellenangaben voraus.",
+   "ar": "البحث العلمي بيتطلب توثيق مصادر نضيف",
+   "bytes": 32448
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "de-c1-day20-s09",
+   "fr": "Das Seminar fordert eigenständiges Denken.",
+   "ar": "الندوة بتطلب تفكير مستقل",
+   "bytes": 23424
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "de-c1-day20-s10",
+   "fr": "Lebenslanges Lernen ist keine Option mehr, sondern Pflicht.",
+   "ar": "التعلم المستمر مبقاش اختيار لكنه واجب",
+   "bytes": 38208
+  },
+  {
+   "line": 11,
+   "file": "day20-line011.mp3",
+   "sentence_id": "de-c1-day20-s11",
+   "fr": "Ein Hochschulstudium verlangt Disziplin.",
+   "ar": "الدراسة الجامعية بتتطلب انضباط",
+   "bytes": 25728
+  },
+  {
+   "line": 12,
+   "file": "day20-line012.mp3",
+   "sentence_id": "de-c1-day20-s12",
+   "fr": "Über die Studiengebühren wird heftig gestritten.",
+   "ar": "الرسوم الدراسية محل جدل شديد",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day20-line013.mp3",
+   "sentence_id": "de-c1-day20-s13",
+   "fr": "Sie bereitet ihre Promotion in Soziologie vor.",
+   "ar": "بتحضر دكتوراه في علم الاجتماع",
+   "bytes": 27648
+  },
+  {
+   "line": 14,
+   "file": "day20-line014.mp3",
+   "sentence_id": "de-c1-day20-s14",
+   "fr": "Die Universität pflegt Partnerschaften mit Unternehmen.",
+   "ar": "الجامعة عندها شراكات مع الشركات",
+   "bytes": 31104
+  },
+  {
+   "line": 15,
+   "file": "day20-line015.mp3",
+   "sentence_id": "de-c1-day20-s15",
+   "fr": "Lebenslanges Lernen ist keine Wahl mehr.",
+   "ar": "التعلم مدى الحياة مبقاش اختيار",
+   "bytes": 26304
+  }
+ ]
+}
