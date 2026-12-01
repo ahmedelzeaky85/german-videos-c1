@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 16,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "de-c1-day16-s01",
+   "fr": "Der Klimawandel ist längst Realität.",
+   "ar": "تغير المناخ بقى حقيقة من زمان",
+   "bytes": 24192
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "de-c1-day16-s02",
+   "fr": "Die Emissionen müssen drastisch gesenkt werden.",
+   "ar": "الانبعاثات لازم تقل بشكل كبير",
+   "bytes": 25344
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "de-c1-day16-s03",
+   "fr": "Der Meeresspiegel steigt stetig an.",
+   "ar": "مستوى البحر بيعلى باستمرار",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "de-c1-day16-s04",
+   "fr": "Ganze Ökosysteme sind vom Kollaps bedroht.",
+   "ar": "أنظمة بيئية كاملة مهددة بالانهيار",
+   "bytes": 26304
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "de-c1-day16-s05",
+   "fr": "Der Ausbau der Windkraft kommt nur schleppend voran.",
+   "ar": "التوسع في طاقة الرياح ماشي ببطء",
+   "bytes": 26688
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "de-c1-day16-s06",
+   "fr": "Jeder Einzelne kann einen Beitrag leisten.",
+   "ar": "كل واحد ممكن يساهم",
+   "bytes": 24384
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "de-c1-day16-s07",
+   "fr": "Plastikmüll belastet die Weltmeere.",
+   "ar": "مخلفات البلاستيك بتضغط على المحيطات",
+   "bytes": 22464
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "de-c1-day16-s08",
+   "fr": "Die Artenvielfalt geht dramatisch zurück.",
+   "ar": "التنوع البيولوجي بيتراجع بشكل مخيف",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "de-c1-day16-s09",
+   "fr": "Nachhaltigkeit darf kein leeres Schlagwort bleiben.",
+   "ar": "الاستدامة مينفعش تفضل شعار فاضي",
+   "bytes": 28032
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "de-c1-day16-s10",
+   "fr": "Wir stehen an einem Wendepunkt.",
+   "ar": "إحنا واقفين عند نقطة تحول",
+   "bytes": 18624
+  },
+  {
+   "line": 11,
+   "file": "day16-line011.mp3",
+   "sentence_id": "de-c1-day16-s11",
+   "fr": "Der Klimawandel ist inzwischen Realität.",
+   "ar": "تغير المناخ بقى حقيقة",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day16-line012.mp3",
+   "sentence_id": "de-c1-day16-s12",
+   "fr": "Die Emissionen müssen drastisch sinken.",
+   "ar": "الانبعاثات لازم تقل بشكل كبير",
+   "bytes": 26304
+  },
+  {
+   "line": 13,
+   "file": "day16-line013.mp3",
+   "sentence_id": "de-c1-day16-s13",
+   "fr": "Die Artenvielfalt schwindet in alarmierendem Tempo.",
+   "ar": "التنوع البيولوجي بيقل بسرعة مقلقة",
+   "bytes": 31104
+  },
+  {
+   "line": 14,
+   "file": "day16-line014.mp3",
+   "sentence_id": "de-c1-day16-s14",
+   "fr": "Jeder kann seinen Teil beitragen.",
+   "ar": "كل واحد ممكن يساهم بنصيبه",
+   "bytes": 21312
+  },
+  {
+   "line": 15,
+   "file": "day16-line015.mp3",
+   "sentence_id": "de-c1-day16-s15",
+   "fr": "Wir stehen an einem entscheidenden Wendepunkt.",
+   "ar": "إحنا عند نقطة تحول حاسمة",
+   "bytes": 24384
+  }
+ ]
+}

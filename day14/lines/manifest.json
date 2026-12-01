@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 14,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "de-c1-day14-s01",
+   "fr": "Die Forschung macht rasante Fortschritte.",
+   "ar": "البحث العلمي بيتقدم بسرعة",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "de-c1-day14-s02",
+   "fr": "Künstliche Intelligenz verändert die Arbeitswelt grundlegend.",
+   "ar": "الذكاء الاصطناعي بيغير عالم الشغل من الأساس",
+   "bytes": 31104
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "de-c1-day14-s03",
+   "fr": "Die Daten müssen sorgfältig ausgewertet werden.",
+   "ar": "البيانات لازم تتحلل بدقة",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "de-c1-day14-s04",
+   "fr": "Das Experiment ließ sich nicht reproduzieren.",
+   "ar": "التجربة ماقدرناش نعيدها",
+   "bytes": 24768
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "de-c1-day14-s05",
+   "fr": "Datenschutz darf nicht auf der Strecke bleiben.",
+   "ar": "حماية البيانات مينفعش تتهمل",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "de-c1-day14-s06",
+   "fr": "Die Entwicklung erneuerbarer Energien schreitet voran.",
+   "ar": "تطوير الطاقة المتجددة ماشي لقدام",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "de-c1-day14-s07",
+   "fr": "Algorithmen treffen zunehmend Entscheidungen für uns.",
+   "ar": "الخوارزميات بتاخد قرارات بدالنا أكتر",
+   "bytes": 28224
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "de-c1-day14-s08",
+   "fr": "Die Technologie birgt Chancen und Risiken.",
+   "ar": "التكنولوجيا فيها فرص ومخاطر",
+   "bytes": 26112
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "de-c1-day14-s09",
+   "fr": "Wissenschaftler warnen vor voreiligen Schlüssen.",
+   "ar": "العلماء بيحذروا من استنتاجات متسرعة",
+   "bytes": 25344
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "de-c1-day14-s10",
+   "fr": "Das Verfahren wurde patentiert.",
+   "ar": "الطريقة دي اتسجلت ببراءة اختراع",
+   "bytes": 18624
+  },
+  {
+   "line": 11,
+   "file": "day14-line011.mp3",
+   "sentence_id": "de-c1-day14-s11",
+   "fr": "Wissenschaftliche Fortschritte verändern unseren Alltag.",
+   "ar": "التقدم العلمي بيغير حياتنا اليومية",
+   "bytes": 30144
+  },
+  {
+   "line": 12,
+   "file": "day14-line012.mp3",
+   "sentence_id": "de-c1-day14-s12",
+   "fr": "Künstliche Intelligenz wirft viele ethische Fragen auf.",
+   "ar": "الذكاء الاصطناعي بيطرح أسئلة أخلاقية كتير",
+   "bytes": 32064
+  },
+  {
+   "line": 13,
+   "file": "day14-line013.mp3",
+   "sentence_id": "de-c1-day14-s13",
+   "fr": "Persönliche Daten müssen geschützt werden.",
+   "ar": "البيانات الشخصية لازم تتحمي",
+   "bytes": 24384
+  },
+  {
+   "line": 14,
+   "file": "day14-line014.mp3",
+   "sentence_id": "de-c1-day14-s14",
+   "fr": "Das Experiment konnte nicht wiederholt werden.",
+   "ar": "التجربة ما اتكررتش",
+   "bytes": 25728
+  },
+  {
+   "line": 15,
+   "file": "day14-line015.mp3",
+   "sentence_id": "de-c1-day14-s15",
+   "fr": "Die Technik bietet zugleich Chancen und Gefahren.",
+   "ar": "التكنولوجيا بتقدم فرص ومخاطر في نفس الوقت",
+   "bytes": 29952
+  }
+ ]
+}

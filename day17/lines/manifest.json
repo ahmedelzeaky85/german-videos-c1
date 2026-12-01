@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 17,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "de-c1-day17-s01",
+   "fr": "Was ist der Sinn des Lebens?",
+   "ar": "إيه معنى الحياة؟",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "de-c1-day17-s02",
+   "fr": "Freiheit ist ohne Verantwortung nicht denkbar.",
+   "ar": "الحرية مش ممكن تتصور من غير مسؤولية",
+   "bytes": 25344
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "de-c1-day17-s03",
+   "fr": "Jede Erkenntnis wirft neue Fragen auf.",
+   "ar": "كل معرفة بتفتح أسئلة جديدة",
+   "bytes": 25728
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "de-c1-day17-s04",
+   "fr": "Der Mensch ist ein Wesen der Widersprüche.",
+   "ar": "الإنسان كائن مليان تناقضات",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "de-c1-day17-s05",
+   "fr": "Zweifel sind der Anfang der Weisheit.",
+   "ar": "الشك بداية الحكمة",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "de-c1-day17-s06",
+   "fr": "Das Glück liegt oft im Verzicht.",
+   "ar": "السعادة غالبا في التخلي",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "de-c1-day17-s07",
+   "fr": "Wahrheit ist selten eindeutig.",
+   "ar": "الحقيقة نادرا ما تكون واضحة",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "de-c1-day17-s08",
+   "fr": "Wir sind das Produkt unserer Entscheidungen.",
+   "ar": "إحنا نتيجة قراراتنا",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "de-c1-day17-s09",
+   "fr": "Nachdenken ist der erste Schritt zur Veränderung.",
+   "ar": "التفكير أول خطوة للتغيير",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "de-c1-day17-s10",
+   "fr": "Die Vergangenheit prägt uns, ohne uns zu bestimmen.",
+   "ar": "الماضي بيشكلنا من غير ما يحدد مصيرنا",
+   "bytes": 29184
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "de-c1-day17-s11",
+   "fr": "Was verleiht unserem Dasein einen Sinn?",
+   "ar": "إيه اللي بيدي لوجودنا معنى؟",
+   "bytes": 25152
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "de-c1-day17-s12",
+   "fr": "Freiheit setzt Verantwortung voraus.",
+   "ar": "الحرية بتتطلب مسؤولية",
+   "bytes": 24192
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "de-c1-day17-s13",
+   "fr": "Jede Antwort wirft neue Fragen auf.",
+   "ar": "كل إجابة بتفتح أسئلة جديدة",
+   "bytes": 25728
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "de-c1-day17-s14",
+   "fr": "Der Zweifel ist der Beginn der Weisheit.",
+   "ar": "الشك بداية الحكمة",
+   "bytes": 26304
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "de-c1-day17-s15",
+   "fr": "Die Vergangenheit prägt uns, ohne uns festzulegen.",
+   "ar": "الماضي بيشكلنا من غير ما يقيدنا",
+   "bytes": 30912
+  }
+ ]
+}

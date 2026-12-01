@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 13,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "de-c1-day13-s01",
+   "fr": "Die Regierung steht unter erheblichem Druck.",
+   "ar": "الحكومة تحت ضغط كبير",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "de-c1-day13-s02",
+   "fr": "Die Wahlbeteiligung ist deutlich gesunken.",
+   "ar": "نسبة المشاركة في الانتخابات نزلت بوضوح",
+   "bytes": 23808
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "de-c1-day13-s03",
+   "fr": "Das Parlament hat den Entwurf mehrheitlich abgelehnt.",
+   "ar": "البرلمان رفض المشروع بالأغلبية",
+   "bytes": 28032
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "de-c1-day13-s04",
+   "fr": "Bürgerinitiativen gewinnen zunehmend an Einfluss.",
+   "ar": "المبادرات الشعبية بتكسب نفوذ أكتر",
+   "bytes": 28608
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "de-c1-day13-s05",
+   "fr": "Die Opposition fordert einen Untersuchungsausschuss.",
+   "ar": "المعارضة بتطالب بلجنة تحقيق",
+   "bytes": 27648
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "de-c1-day13-s06",
+   "fr": "Die Debatte verläuft zunehmend emotional.",
+   "ar": "النقاش بيبقى عاطفي أكتر",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "de-c1-day13-s07",
+   "fr": "Ein Kompromiss zeichnet sich ab.",
+   "ar": "حل وسط بدأ يظهر",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "de-c1-day13-s08",
+   "fr": "Das Gesetz greift tief in die Grundrechte ein.",
+   "ar": "القانون بيتدخل بعمق في الحقوق الأساسية",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "de-c1-day13-s09",
+   "fr": "Die Medien berichteten ausführlich über den Skandal.",
+   "ar": "الإعلام غطى الفضيحة بالتفصيل",
+   "bytes": 30528
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "de-c1-day13-s10",
+   "fr": "Politisches Engagement beginnt vor Ort.",
+   "ar": "المشاركة السياسية بتبدأ من المكان اللي أنت فيه",
+   "bytes": 24384
+  },
+  {
+   "line": 11,
+   "file": "day13-line011.mp3",
+   "sentence_id": "de-c1-day13-s11",
+   "fr": "Die Regierung muss den Bürgern Rechenschaft ablegen.",
+   "ar": "الحكومة لازم تحاسب قدام المواطنين",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day13-line012.mp3",
+   "sentence_id": "de-c1-day13-s12",
+   "fr": "Die Wahlbeteiligung erreichte einen Tiefstand.",
+   "ar": "المشاركة في الانتخابات وصلت أدنى مستوى",
+   "bytes": 28224
+  },
+  {
+   "line": 13,
+   "file": "day13-line013.mp3",
+   "sentence_id": "de-c1-day13-s13",
+   "fr": "Die Opposition verlangt einen Untersuchungsausschuss.",
+   "ar": "المعارضة بتطالب بلجنة تحقيق",
+   "bytes": 28032
+  },
+  {
+   "line": 14,
+   "file": "day13-line014.mp3",
+   "sentence_id": "de-c1-day13-s14",
+   "fr": "Zwischen den Parteien zeichnet sich ein Kompromiss ab.",
+   "ar": "بين الأحزاب بدأ يظهر حل وسط",
+   "bytes": 28992
+  },
+  {
+   "line": 15,
+   "file": "day13-line015.mp3",
+   "sentence_id": "de-c1-day13-s15",
+   "fr": "Bürgerschaftliches Engagement beginnt vor Ort.",
+   "ar": "المشاركة المدنية بتبدأ من المحلي",
+   "bytes": 26688
+  }
+ ]
+}
