@@ -1,0 +1,184 @@
+{
+ "level": "c1",
+ "day": 24,
+ "count": 22,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "de-c1-day24-s01",
+   "fr": "Omar, du hast dich auf die Stelle beworben, oder?",
+   "ar": "عمر، أنت قدمت على الوظيفة مش كده؟",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "de-c1-day24-s02",
+   "fr": "Ja, gestern war das Vorstellungsgespräch.",
+   "ar": "أيوه إمبارح كانت المقابلة",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "de-c1-day24-s03",
+   "fr": "Und, wie ist es gelaufen?",
+   "ar": "وعدت إزاي؟",
+   "bytes": 14784
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "de-c1-day24-s04",
+   "fr": "Ich glaube, ganz gut.",
+   "ar": "أظن كويس",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "de-c1-day24-s05",
+   "fr": "Was hat man dich gefragt?",
+   "ar": "سألوك عن إيه؟",
+   "bytes": 13248
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "de-c1-day24-s06",
+   "fr": "Nach meinen Stärken und meiner Teamfähigkeit.",
+   "ar": "عن نقط قوتي وشغلي في فريق",
+   "bytes": 25152
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "de-c1-day24-s07",
+   "fr": "Das sind die Klassiker.",
+   "ar": "دي الأسئلة المعتادة",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "de-c1-day24-s08",
+   "fr": "Dann wollten sie wissen, wo ich mich in fünf Jahren sehe.",
+   "ar": "وبعدين عايزين يعرفوا أنا شايف نفسي فين بعد خمس سنين",
+   "bytes": 24768
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "de-c1-day24-s09",
+   "fr": "Und was hast du geantwortet?",
+   "ar": "وإنت رديت بإيه؟",
+   "bytes": 12864
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "de-c1-day24-s10",
+   "fr": "In einer leitenden Position, aber mit Bodenhaftung.",
+   "ar": "في منصب قيادي لكن بأرجل على الأرض",
+   "bytes": 30528
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "de-c1-day24-s11",
+   "fr": "Eine kluge Antwort.",
+   "ar": "إجابة ذكية",
+   "bytes": 16128
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "de-c1-day24-s12",
+   "fr": "Hoffentlich sehen sie das auch so.",
+   "ar": "يا رب يشوفوها كده",
+   "bytes": 16704
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "de-c1-day24-s13",
+   "fr": "Wann erfährst du das Ergebnis?",
+   "ar": "إمتى هتعرف النتيجة؟",
+   "bytes": 16128
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "de-c1-day24-s14",
+   "fr": "Innerhalb von zwei Wochen.",
+   "ar": "خلال أسبوعين",
+   "bytes": 16128
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "de-c1-day24-s15",
+   "fr": "Die Zeit des Wartens ist am schlimmsten.",
+   "ar": "وقت الانتظار هو الأسوأ",
+   "bytes": 22272
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "de-c1-day24-s16",
+   "fr": "Allerdings, ich kann kaum schlafen.",
+   "ar": "فعلا بالكاد بنام",
+   "bytes": 19392
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "de-c1-day24-s17",
+   "fr": "Lenk dich ein wenig ab.",
+   "ar": "شتت نفسك شوية",
+   "bytes": 13632
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "de-c1-day24-s18",
+   "fr": "Ich gehe heute Abend ins Kino.",
+   "ar": "هروح السينما النهاردة بالليل",
+   "bytes": 17664
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "de-c1-day24-s19",
+   "fr": "Eine gute Idee.",
+   "ar": "فكرة كويسة",
+   "bytes": 14784
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "de-c1-day24-s20",
+   "fr": "Kommst du mit?",
+   "ar": "هتيجي معايا؟",
+   "bytes": 8832
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "de-c1-day24-s21",
+   "fr": "Gern, wenn ich rechtzeitig fertig werde.",
+   "ar": "بكل سرور لو خلصت في الميعاد",
+   "bytes": 19392
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "de-c1-day24-s22",
+   "fr": "Wunderbar, ich freue mich.",
+   "ar": "جميل أنا مبسوط",
+   "bytes": 17472
+  }
+ ]
+}

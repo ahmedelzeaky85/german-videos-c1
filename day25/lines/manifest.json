@@ -1,0 +1,128 @@
+{
+ "level": "c1",
+ "day": 25,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "de-c1-day25-s01",
+   "fr": "Gesellschaftliche Werte unterliegen einem stetigen Wandel.",
+   "ar": "قيم المجتمع بتتغير باستمرار",
+   "bytes": 29952
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "de-c1-day25-s02",
+   "fr": "Die Generationen denken oft unterschiedlich.",
+   "ar": "الأجيال غالبا بتفكر بشكل مختلف",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "de-c1-day25-s03",
+   "fr": "Toleranz setzt gegenseitigen Respekt voraus.",
+   "ar": "التسامح بيتطلب احترام متبادل",
+   "bytes": 26112
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "de-c1-day25-s04",
+   "fr": "Immer mehr Menschen leben allein.",
+   "ar": "ناس أكتر بتعيش لوحدها",
+   "bytes": 19584
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "de-c1-day25-s05",
+   "fr": "Ehrenamtliches Engagement stärkt den Zusammenhalt.",
+   "ar": "العمل التطوعي بيقوي التماسك",
+   "bytes": 28608
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "de-c1-day25-s06",
+   "fr": "Konsum bestimmt vielerorts den Alltag.",
+   "ar": "الاستهلاك بيحدد الحياة اليومية في أماكن كتير",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "de-c1-day25-s07",
+   "fr": "Er legt großen Wert auf Ehrlichkeit.",
+   "ar": "هو بيهتم جدا بالصدق",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "de-c1-day25-s08",
+   "fr": "Eine Gesellschaft braucht Vorbilder.",
+   "ar": "المجتمع محتاج قدوات",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "de-c1-day25-s09",
+   "fr": "Minimalismus liegt im Trend.",
+   "ar": "البساطة في الاستهلاك موضة دلوقتي",
+   "bytes": 20352
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "de-c1-day25-s10",
+   "fr": "Wohlstand allein macht nicht glücklich.",
+   "ar": "الرخا لوحده مش بيسعد",
+   "bytes": 21504
+  },
+  {
+   "line": 11,
+   "file": "day25-line011.mp3",
+   "sentence_id": "de-c1-day25-s11",
+   "fr": "Die Werte einer Gesellschaft entwickeln sich ständig weiter.",
+   "ar": "قيم المجتمع بتتطور باستمرار",
+   "bytes": 31104
+  },
+  {
+   "line": 12,
+   "file": "day25-line012.mp3",
+   "sentence_id": "de-c1-day25-s12",
+   "fr": "Die Generationen denken nicht immer gleich.",
+   "ar": "الأجيال مش دايما بتفكر زي بعض",
+   "bytes": 26688
+  },
+  {
+   "line": 13,
+   "file": "day25-line013.mp3",
+   "sentence_id": "de-c1-day25-s13",
+   "fr": "Toleranz setzt gegenseitige Achtung voraus.",
+   "ar": "التسامح بيفترض احتراما متبادلا",
+   "bytes": 28608
+  },
+  {
+   "line": 14,
+   "file": "day25-line014.mp3",
+   "sentence_id": "de-c1-day25-s14",
+   "fr": "Ehrenamt stärkt den gesellschaftlichen Zusammenhalt.",
+   "ar": "التطوع بيقوي التماسك المجتمعي",
+   "bytes": 29952
+  },
+  {
+   "line": 15,
+   "file": "day25-line015.mp3",
+   "sentence_id": "de-c1-day25-s15",
+   "fr": "Wohlstand allein macht nicht glücklich.",
+   "ar": "الرخا لوحده مش بيسعد",
+   "bytes": 23424
+  }
+ ]
+}
